@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (unreleased)
+
+- The release zip carries the licence of nlohmann/json, which is built into
+  the program, as `licenses/nlohmann-json.txt`, with the copyright lines of
+  the code by other authors in it.
+
 ## 0.1.0 (2026-10-23)
 
 - `meshcentral://` connections to the desktops of MeshCentral agents through

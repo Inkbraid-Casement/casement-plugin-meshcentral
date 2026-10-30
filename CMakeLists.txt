@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(casement_plugin_meshcentral VERSION 0.1.0 LANGUAGES CXX)
+project(casement_plugin_meshcentral VERSION 0.1.1 LANGUAGES CXX)
 
 # The static C runtime with MSVC too, as MinGW links statically
 # (cmake/casement.cmake): one self-contained exe, no runtime DLLs to ship.

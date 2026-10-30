@@ -38,6 +38,7 @@ and unpack it into `%LOCALAPPDATA%\Casement\plugins\`, so that you get
         icon.png
         casement-meshcentral.exe
         LICENSE, README.md, CHANGELOG.md
+        licenses\
 ```
 
 then restart Casement. The program is a single 64-bit executable for
@@ -394,7 +395,8 @@ The device's lock key state is only logged; no proposal covers showing it.
 The plugin is licensed under the **Apache License 2.0** ([LICENSE](LICENSE)).
 
 - `third_party/nlohmann/`: [nlohmann/json](https://github.com/nlohmann/json)
-  3.12.0, MIT licence (`third_party/nlohmann/LICENSE.MIT`).
+  3.12.0, MIT licence (`third_party/nlohmann/LICENSE.MIT`, in the release
+  zip as `licenses/nlohmann-json.txt`).
 - `src/casement/`, `tools/sim/`, `tests/check.h`, `cmake/` and
   `ci/mingw-deps.sh` are Inkbraid's shared plugin layer
   (casement-plugin-common), under this repository's licence.
