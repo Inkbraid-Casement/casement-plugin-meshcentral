@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1 (unreleased)
+## 0.1.1 (2026-11-29)
 
 - The release zip carries the licence of nlohmann/json, which is built into
   the program, as `licenses/nlohmann-json.txt`, with the copyright lines of
